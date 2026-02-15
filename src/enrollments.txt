@@ -1,0 +1,2 @@
+Student: Sushant, Course: CS101, Credits: 25, Total Fee: Rs 30000.0
+Student: sushant lama, Course: CS101L, Credits: 2, Total Fee: Rs 4000.0
